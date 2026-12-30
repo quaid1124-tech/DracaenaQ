@@ -1,0 +1,177 @@
+/* 因習村ゴーアウト */
+.village{
+  --night:#04151f;
+  --ink:#06121b;
+  --paper:#fff0d3;
+  --line:#375058;
+  --gold:#f7cd87;
+  --red:#ff8c71;
+  --serif:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;
+  background:var(--night);
+  color:var(--paper);
+  line-break:strict;
+}
+.village header,.village footer{background:var(--ink)}
+.village small,.village b{color:var(--gold)}
+.village h2,.village h3{font-family:var(--serif)}
+.village .go,.village .go:hover{background:#b1392c;color:white}
+.village .go:hover{background:#ca422e}
+.village .watch{border-color:var(--gold);color:var(--paper)}
+.village .feature{border:0}
+.village .caption{color:#b8ccd0}
+.village .caption a{color:var(--gold)}
+.village .world dl div{border-color:var(--line)}
+.village .world dt{color:var(--gold)}
+.village .beta{font:600 13px/1.3 "Yu Gothic",sans-serif;display:inline-block;vertical-align:middle;color:var(--red);border:1px solid #bb6b5d;padding:4px 9px;margin:0 0 5px 16px;border-radius:3px}
+.village a.trailer::before{background:linear-gradient(transparent 55%,#040912f5)}
+.village .duration{background:#001017cd}
+.village-hero{
+  background:linear-gradient(100deg,#03141df7 5%,#042332b8 41%,#001b261a 71%),url("forest.webp") center 75% / cover;
+  border-block:1px solid #ad804b;
+}
+.village-stage{
+  width:min(86%,1150px);margin:auto;display:grid;align-items:center;
+  grid-template-columns:55% 45%;padding:clamp(56px,6vw,100px) 0;
+}
+.village-copy{position:relative;z-index:1}
+.village-title{font:900 clamp(48px,6.3vw,86px)/1.24 var(--serif);letter-spacing:.08em;text-shadow:0 3px 12px #0008;margin:20px 0}
+.village-title span{font-size:.68em;letter-spacing:.035em}
+.village-title a{text-decoration:none}
+.village-tag{color:var(--red);font:700 clamp(20px,2.1vw,30px)/1.55 var(--serif);letter-spacing:.085em;margin:.7em 0}
+.village-facts{font-size:.92em;font-weight:bold;letter-spacing:.05em;margin:1.5em 0}
+.village-copy .actions{gap:14px}
+.fan{position:relative;width:100%;aspect-ratio:1.31;margin:auto}
+.fuda{position:relative;display:block;container-type:inline-size;aspect-ratio:1061/1482}
+.fuda img,.track img{display:block;width:100%;height:100%;object-fit:contain}
+.fuda[data-rank]::before,.fuda[data-rank]::after{
+  content:attr(data-rank);position:absolute;font:bold 18cqi/1 Georgia,serif;color:#fff5dc;text-shadow:0 1px 4px #000a
+}
+.fuda[data-rank]::before{top:5%;left:7%}
+.fuda[data-rank]::after{bottom:5%;right:7%;transform:rotate(180deg)}
+.fan .fuda{width:44%;position:absolute;top:10%;filter:drop-shadow(0 14px 18px #0009)}
+.fan .fuda:first-child{left:5%;transform:rotate(-15deg)}
+.fan .fuda:nth-child(2){right:5%;transform:rotate(15deg)}
+.fan .fuda:last-child{left:28%;top:2%;transform:rotate(-2deg)}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){
+  .fan .fuda{transition:translate .35s ease}
+  .fan:hover .fuda:first-child{translate:-6% 0}
+  .fan:hover .fuda:nth-child(2){translate:6% 0}
+  .fan:hover .fuda:last-child{translate:0 -5%}
+}
+@media(max-width:1000px){
+  .village-copy{font-size:14px}
+  .village .actions .go{padding-inline:15px}
+  .village .watch{padding-inline:14px 6px}
+}
+@media(max-width:800px){
+  .village-stage{display:flex;flex-direction:column;gap:32px;width:min(90%,600px);padding:38px 0 32px}
+  .village-hero{background:linear-gradient(#03141dee,#04233291 55%,#051e2b22),url("forest.webp") center bottom / cover}
+  .village-title{font-size:clamp(41px,12vw,68px)}
+  .village-copy{text-align:center;font-size:clamp(12px,3.8vw,16px)}
+  .village-copy .actions{justify-content:center;gap:10px;font-size:clamp(12px,3.6vw,15px)}
+  .village-facts{letter-spacing:0}
+  .fan{width:min(93%,375px)}
+}
+@media(max-width:380px){
+  .village .actions .go{padding-inline:11px}
+  .village .watch{padding-inline:10px 4px}
+  .village .beta{font-size:11px;margin-left:8px;padding:4px}
+  .village .world dl{font-size:14px}
+  .village .world dt{width:7em}
+  .village .caption{font-size:11px}
+}
+
+/* Rulebook and corridor examples */
+.guide nav{background:#051923f7;border-bottom:1px solid var(--line);z-index:3}
+.guide nav a{padding:14px min(3%,32px)}
+.guide section{scroll-margin-top:60px}
+.guide .feature section{scroll-margin-top:82px}
+.village-book{background:#f8f0df;color:#20272c}
+.village-book section{max-width:930px;padding:48px 5%;border-top:1px solid #bba16b7a}
+.village-book small,.village-book b{color:#923529}
+.village-book h2,.catalogue h2{font-size:clamp(24px,3.1vw,36px);margin:8px 0 24px}
+.village-book h3{margin:30px 0 6px;color:#823023;font-size:clamp(18px,2.2vw,23px)}
+.village-book h3+p{margin-top:5px}
+.village-book p,.village-book li{line-height:1.95}
+.village-book details{border-color:#d5c3a4}
+.village-book summary,.catalogue summary{list-style:none;display:flex;justify-content:space-between;gap:15px}
+.guide summary::-webkit-details-marker{display:none}
+.guide summary::after{content:"＋"}
+.guide details[open] summary::after{content:"−"}
+.village-book details p,.catalogue details p{margin-top:0}
+.village-book :focus-visible{outline-color:#b1392c}
+.deal-grid{display:grid;grid-template-columns:1fr 1fr;margin:24px 0;background:#ecdfc6;padding:14px 0}
+.deal-grid div{text-align:center;display:grid}
+.deal-grid div+div{border-left:1px solid #bea87e}
+.deal-grid span{opacity:.85;font-size:.9em}
+.village-book table{border-collapse:collapse;text-align:center;width:100%;margin:24px auto;font-variant-numeric:tabular-nums}
+.village-book caption{font-weight:bold;margin-bottom:.75em}
+.village-book th,.village-book td{padding:8px 0;border-bottom:1px solid #cdbb97}
+.village-book thead{background:#102e39;color:var(--paper)}
+.score-note{border-left:4px solid #a43529;background:#eedfc5;padding:16px 22px;margin:24px auto}
+.score-note p{margin:.5em 0 0}
+.demonstration{padding:26px 5%;background:radial-gradient(ellipse at 50% 35%,#114054,#071d29 72%);color:var(--paper);text-align:center;margin:28px auto;border-radius:10px}
+.demonstration h3{color:var(--paper);margin:0 0 8px}
+.demonstration p{font-size:15px}
+.demonstration :focus-visible{outline-color:var(--gold)}
+.track{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2%;margin:22px 0 15px}
+.track button{padding:0;background:none;color:#d5e3e8;font-size:15px;line-height:1.5}
+.track img{height:auto;margin-bottom:7px;aspect-ratio:1061/1482;border-radius:5%}
+.track button[aria-pressed=true]{color:var(--gold)}
+.track button[aria-pressed=true] img{outline:3px solid var(--gold);box-shadow:0 0 20px #f8b94988}
+.track button:hover img{filter:brightness(1.25)}
+.demonstration #edict{font-weight:bold;color:var(--gold);font-size:clamp(14px,2.5vw,18px);margin:10px 0}
+.hands{font-size:15px;max-width:430px;margin:0 auto 22px}
+.hands div{display:flex;align-items:baseline;justify-content:space-between;padding:5px 0;border-bottom:1px solid #466171}
+.hands dd{color:#ffab96;font-weight:bold;margin:0}
+.hands dd.legal{color:#95efce}
+#advance{font-size:15px;padding:12px 22px;color:#102c37;background:var(--gold)}
+#advance:hover{background:#ffdf9d}
+
+/* Original cards */
+.catalogue{width:min(88%,1080px);max-width:none;padding:60px 0 0;text-align:center}
+.catalogue>p{max-width:730px;text-align:left;margin:16px auto}
+.catalogue>.hint{font-size:14px;text-align:center;color:#b8ccd0}
+.card-list{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 3%;margin:38px auto}
+.entry a{display:block;margin:auto;max-width:180px}
+.entry a:hover{filter:brightness(1.15)}
+.entry h3{font:700 21px var(--serif);margin:12px 0 0}
+.entry b{font-size:14px}
+.entry p{font-size:15px;line-height:1.7;color:#d3e0e6;text-align:left;max-width:280px;margin:6px auto}
+.catalogue p+h2{margin-top:52px}
+.catalogue details{border-color:var(--line);text-align:left;max-width:760px;margin:auto}
+.expansion{grid-template-columns:repeat(4,1fr)}
+.catalogue dialog{width:min(92vw,490px);padding:20px;background:var(--night);border:1px solid var(--gold);border-radius:12px;color:var(--paper)}
+.catalogue dialog .fuda{margin:auto;width:min(65%,36vh)}
+.catalogue dialog p{text-align:left;margin:10px auto 0;font-size:15px}
+.catalogue dialog button{flex:none;border-radius:50%;background:#163847;color:var(--paper);width:40px;height:40px;font-size:18px;padding:0}
+.catalogue dialog button:hover{background:#275564}
+.catalogue dialog .switch{margin-top:14px;justify-content:space-between}
+.catalogue dialog h3{font-size:18px;margin:0}
+.end-links{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:center;padding:44px 5%}
+@media(max-width:800px){
+  .village-book section{padding:36px 6%}
+  .village-book,.catalogue,.end-links{font-size:15px}
+  .guide nav a{font-size:14px;padding-inline:2%}
+  .card-list{grid-template-columns:1fr 1fr;gap:26px 6%}
+  .entry h3{font-size:18px}
+  .entry p{font-size:14px}
+  .demonstration{padding:22px 5%}
+  .track{gap:8px}
+  .track button{font-size:13px}
+  .demonstration p,.hands{font-size:14px}
+}
+@media(max-width:520px){
+  .track{grid-template-columns:repeat(3,1fr);gap:13px 9%;max-width:260px;margin-inline:auto}
+  .track img{margin-bottom:4px}
+  .guide nav a{padding-inline:0;font-size:13px}
+  .guide nav{justify-content:space-evenly}
+  .village-book,.catalogue{font-size:14px}
+  .village-book h2,.catalogue h2{font-size:clamp(20px,6vw,26px)}
+  .demonstration p,.hands{font-size:13px}
+  .demonstration p:not(#edict){text-align:left}
+  .demonstration #edict{font-size:13px}
+  .catalogue dialog h3{font-size:15px}
+  .entry p{font-size:13px}
+  .end-links{flex-direction:column}
+}

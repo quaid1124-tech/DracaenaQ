@@ -3,19 +3,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DracaenaQ｜ボードゲーム制作サークル</title>
-<meta name="description" content="DracaenaQ（ドラセナQ）の公式サイト。メガミスチーフの遊び方、60秒の紹介動画、VRChatで遊べるワールドと、運営するグループ「夜ボドゲタイム」を紹介します。">
-<link rel="stylesheet" href="style.css?v=3"><link rel="icon" href="logo.png">
+<meta name="description" content="DracaenaQ（ドラセナQ）の公式サイト。「メガミスチーフ」「因習村ゴーアウト」の遊び方や紹介動画、VRChatの公開ワールドと、運営するグループ「夜ボドゲタイム」を紹介します。">
+<link rel="stylesheet" href="style.css?v=4"><link rel="icon" href="logo.png">
+<link rel="stylesheet" href="goout/village.css">
+<script src="trailer.js?v=2" defer></script>
 <header class="site-header">
   <a href="./index.html"><img src="logo.png" alt="">DracaenaQ</a>
   <div class="site-links" role="navigation" aria-label="サイト内メニュー">
-    <a href="#movie">紹介動画</a>
-    <a href="#vrchat">VRChat</a>
-    <a href="#cast">登場人物</a>
+    <a href="#megamischief">メガミスチーフ</a>
+    <a href="#goout">因習村ゴーアウト</a>
     <a href="#about">サークル紹介</a>
     <a href="#community">夜ボドゲタイム</a>
   </div>
 </header>
-<main><div class="hero"><div><small>◆　CARD GAME　 /　 01</small><h1><img src="title.webp" alt="MEGAMISCHIEF"></h1><strong>メガミスチーフ</strong>
+<main><div class="hero" id="megamischief"><div><small>◆　CARD GAME　 /　 01</small><h1><img src="title.webp" alt="MEGAMISCHIEF"></h1><strong>メガミスチーフ</strong>
 <h2>この贈り物、<br>最下位ならもらえます。</h2>
 <p>場のカードを狙う？　それとも、あえて負ける？<br>女神たちのリンゴをめぐるトリックテイキング。</p>
 <p>3〜6人　｜　約20分　｜　10歳以上</p>
@@ -24,6 +25,7 @@
   <a class="watch" href="#movie" data-play>紹介動画（60秒）</a>
   <a href="rules.pdf">説明書 PDF ↗</a>
 </div>
+<div class="work-links"><a href="#cast">登場人物 ↓</a><a href="#vrchat">VRChatで遊ぶ ↓</a></div>
 </div><img class="art" src="eris.webp" alt="黄金のリンゴを指さすエリス"></div>
 <div class="feature">
   <section id="movie" aria-labelledby="movie-title">
@@ -36,7 +38,7 @@
     </a>
     <div class="caption">VRChatでのプレイ映像<a href="https://youtu.be/NFsgpDUBNR0" target="_blank" rel="noopener">YouTubeで見る ↗</a></div>
   </section>
-  <section id="vrchat" aria-labelledby="world-title">
+  <section id="vrchat" class="world" aria-labelledby="world-title">
     <small>WORLD　 /　 MEGAMISCHIEF</small>
     <h2 id="world-title">VRChatで公開中</h2>
     <p>神殿の円卓で、フレンドとひと勝負。音声付きのルール説明があり、人数が足りないときはBOTも参加できます。</p>
@@ -49,8 +51,54 @@
     <a class="go" href="https://vrchat.com/home/world/wrld_6d19ef88-eb05-4832-a212-98f64db2a302" target="_blank" rel="noopener">VRChatでワールドを開く　↗</a>
   </section>
 </div>
-<script src="trailer.js"></script>
 <section id="cast"><small>CHARACTERS　 /　 MEGAMISCHIEF</small><h2>四人の女神とパリス</h2><div class="portraits"><button style="--t:#ffce48" data-note="王冠をかぶり、金の杖を持つ女神。通常色のカードは、左の赤いリンゴ1個につき1点です。" aria-label="ヘラを拡大"><img loading="lazy" src="hera.webp" alt="ヘラ"><b>ヘラ</b><span>イエロー</span><span>1〜17</span></button><button style="--t:#ff8bbb" data-note="髪にバラを飾り、貝殻に乗った女神。通常色のカードは、左の赤いリンゴ1個につき1点です。" aria-label="アフロディーテを拡大"><img loading="lazy" src="aphrodite.webp" alt="アフロディーテ"><b>アフロディーテ</b><span>マゼンタ</span><span>1〜17</span></button><button style="--t:#64d9f4" data-note="フクロウの盾と槍を手にした女神。通常色のカードは、左の赤いリンゴ1個につき1点です。" aria-label="アテナを拡大"><img loading="lazy" src="athena.webp" alt="アテナ"><b>アテナ</b><span>シアン</span><span>1〜17</span></button><button style="--t:#c0a1ef" data-note="どの色よりも強いカード。獲得すると黄金のリンゴが失点になります。" aria-label="エリスを拡大"><img loading="lazy" src="goddess.webp" alt="エリス"><b>エリス</b><span>ブラック</span><span>18〜24</span></button><button style="--t:#fff5e0" data-note="最も弱いカード。得点計算で1枚につきブラックを1枚除外できます。" aria-label="パリスを拡大"><img loading="lazy" src="paris.webp" alt="パリス"><b>パリス</b><span>ホワイト</span><span>0 × 2枚</span></button></div><div class="fruit"><span><img src="red.webp" alt="">赤いリンゴは加点</span><span><img src="gold.webp" alt="">黄金のリンゴは失点</span></div><dialog aria-labelledby="who"><button class="close" aria-label="閉じる">×</button><img alt=""><div class="switch"><button aria-label="前の人物">←</button><h2 id="who"></h2><button aria-label="次の人物">→</button></div><p></p></dialog></section><script src="gallery.js"></script>
+<div id="goout" class="village">
+<div class="village-hero">
+  <div class="village-stage">
+    <div class="village-copy">
+      <small>◆　CARD GAME　 /　 02</small>
+      <h2 class="village-title"><a href="goout/">因習村<span>ゴーアウト</span></a></h2>
+      <p class="village-tag">札を出し切れ。村を出ろ。</p>
+      <p>鏡を出すな。今度は、鈴を出すな。<br>誰かがパスするたびに、村の掟が変わる。<br>あなたは掟を守る？　それとも、禁忌を破る？</p>
+      <p class="village-facts">3〜4人　｜　全3ラウンド　｜　BOT対応</p>
+      <div class="actions">
+        <a class="go" href="goout/#rules">遊び方を見る　→</a>
+        <a class="watch" href="#goout-movie" data-play>紹介動画（43秒）</a>
+      </div>
+      <div class="work-links"><a href="goout/#suits">札一覧 →</a><a href="#goout-world">VRChatで遊ぶ ↓</a></div>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <span class="fuda" data-rank="4"><img src="goout/mirror.webp" alt=""></span>
+      <span class="fuda" data-rank="5"><img src="goout/bell.webp" alt=""></span>
+      <span class="fuda" data-rank="2"><img src="goout/mask.webp" alt=""></span>
+    </div>
+  </div>
+</div>
+<div class="feature">
+  <section id="goout-movie" aria-labelledby="goout-movie-title">
+    <small>MOVIE　 /　 因習村ゴーアウト</small>
+    <h2 id="goout-movie-title">43秒でのぞく、村の掟</h2>
+    <a class="trailer" href="https://youtu.be/ZygU3-Az0ow" target="_blank" rel="noopener" aria-label="因習村ゴーアウトの紹介動画を再生（43秒）">
+      <img src="goout/court.webp" width="1280" height="720" loading="lazy" alt="鳥居の前の卓で、出せない札に赤い「禁」の文字が浮かぶ場面">
+      <span class="play-label">紹介動画を再生</span>
+      <span class="duration">0:43</span>
+    </a>
+    <div class="caption">VRChatでのプレイ映像<a href="https://youtu.be/ZygU3-Az0ow" target="_blank" rel="noopener">YouTubeで見る ↗</a></div>
+  </section>
+  <section id="goout-world" class="world" aria-labelledby="goout-world-title">
+    <small>WORLD　 /　 因習村ゴーアウト</small>
+    <h2 id="goout-world-title">VRChatで公開中<span class="beta">ベータ版</span></h2>
+    <p>鳥居をくぐり、月明かりの境内へ。空席にはBOTを入れられるので、ひとりでも遊べます。卓には音声で聞けるルールブックもあります。</p>
+    <dl>
+      <div><dt>プレイ人数</dt><dd>1卓 3〜4人（BOT対応）</dd></div>
+      <div><dt>ラウンド数</dt><dd>全3ラウンド</dd></div>
+      <div><dt>対応機種</dt><dd>Windows PC / Android</dd></div>
+      <div><dt>ワールド定員</dt><dd>最大32人（推奨16人）</dd></div>
+    </dl>
+    <a class="go" href="https://vrchat.com/home/world/wrld_b3709c08-3a61-4a0c-bbb1-97a8a0b4aec0" target="_blank" rel="noopener">VRChatでワールドを開く　↗</a>
+  </section>
+</div>
+</div>
 <section id="about" aria-labelledby="about-title">
   <small>ABOUT　 /　 DracaenaQ</small>
   <h2 id="about-title">サークル紹介</h2>

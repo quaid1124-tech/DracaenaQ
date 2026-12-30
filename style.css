@@ -57,12 +57,12 @@ a.trailer::before{content:"";position:absolute;inset:0;background:linear-gradien
 .duration{right:4%;padding:1px 9px;font-size:14px;background:#130414cf;border-radius:4px}
 .caption{display:flex;justify-content:space-between;margin-top:14px;color:#e5c8d7;font-size:14px}
 .caption a,.group-link a{color:#ffda88}
-#vrchat p{margin:0;line-height:1.8}
-#vrchat dl{margin:16px 0 22px}
-#vrchat dl div{display:flex;align-items:baseline;border-bottom:1px solid #7746699c;padding:6px 0;line-height:1.65}
-#vrchat dt{font-weight:bold;color:#ffda88;font-size:.9em;width:8em;flex:none}
-#vrchat dd{margin:0}
-#vrchat .go,#community .go{text-align:center}
+.world p{margin:0;line-height:1.8}
+.world dl{margin:16px 0 22px}
+.world dl div{display:flex;align-items:baseline;border-bottom:1px solid #7746699c;padding:6px 0;line-height:1.65}
+.world dt{font-weight:bold;color:#ffda88;font-size:.9em;width:8em;flex:none}
+.world dd{margin:0}
+.world .go,#community .go{text-align:center}
 
 /* Circle and community */
 #about{padding:58px 0 72px;text-align:center}
@@ -92,7 +92,7 @@ a.trailer::before{content:"";position:absolute;inset:0;background:linear-gradien
  .site-links a{padding:4px 0}
  .feature,#about{width:min(88%,600px)}
  .feature{display:flex;flex-direction:column;gap:38px}
- #vrchat .go{width:100%}
+ .world .go{width:100%}
  #community{grid-template-columns:1fr;gap:15px;padding:24px 6% 30px;text-align:center;font-size:15px}
  #community img{width:min(62%,185px);margin:auto}
  #community p,#about>p{text-align:left}
@@ -107,13 +107,19 @@ a.trailer::before{content:"";position:absolute;inset:0;background:linear-gradien
  .watch::before{margin-right:6px}
  .play-label{left:6%;gap:10px;font-size:14px;bottom:10%}
  .caption{font-size:12px}
- #vrchat dt{width:7.4em}
+ .world dt{width:7.4em}
  #community{font-size:14px}
  #community small{font-size:11px;letter-spacing:.1em}
- #community .go,#vrchat .go{padding-inline:6px}
+ #community .go,.world .go{padding-inline:6px}
  .group-link{font-size:12px}
 }
 @media(max-width:350px){
  .hero p:first-of-type{max-width:19em;text-wrap:balance}
  .hero p:first-of-type br{display:none}
+}
+.work-links{display:flex;gap:24px;margin-top:18px;font-size:14px;color:#ffda88}
+@media(max-width:430px){
+  .site-header .site-links{font-size:13px;display:grid;grid-template-columns:1fr 1fr;gap:0;text-align:center}
+  .site-links a{padding:7px 0}
+  .site-links a:nth-child(odd){border-right:1px solid #ffdc9b35}
 }
