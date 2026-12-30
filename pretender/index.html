@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRETENDER（プリテンダー）｜遊び方とVRChatワールド｜DracaenaQ</title>
+<meta name="description" content="その6、本当に6点？ 3〜6人のカードゲーム『PRETENDER』の遊び方。カードを選んで試せる最終ラウンド、得点計算機、VRChatの公開ワールドを紹介します。">
+<meta property="og:title" content="PRETENDER（プリテンダー）｜DracaenaQ">
+<meta property="og:description" content="数字が大きいほど、偽物が多い。2枚のうち、どちらを得点にする？">
+<meta property="og:image" content="https://quaid1124-tech.github.io/DracaenaQ/pretender/pretender.png">
+<meta property="og:url" content="https://quaid1124-tech.github.io/DracaenaQ/pretender/">
+<link rel="icon" href="../logo.png">
+<link rel="stylesheet" href="../style.css?v=4">
+<link rel="stylesheet" href="pretender.css">
+<script defer src="play.js"></script>
+</head>
+<body class="pt pt-page">
+<header>
+  <a href="../index.html"><img src="../logo.png" alt="">DracaenaQ</a>
+  <a href="https://vrchat.com/home/launch?worldId=wrld_45ee3e3a-380d-419a-80a6-ad4f58e15efb" target="_blank" rel="noopener">VRChatで遊ぶ ↗</a>
+</header>
+<main>
+<div class="pt-cover">
+  <div class="pt-intro">
+    <small>◆　CARD GAME　 /　 03</small>
+    <h1 class="pt-logo"><img src="pretender.png" alt="PRETENDER" width="1280" height="720"></h1>
+    <div class="pt-kana">プリテンダー</div>
+    <p class="pt-catch">その「6」、本当に<span>6点？</span></p>
+    <p>同じ数字でも、本物ならそのまま得点。<br>偽物なら、何点に見えてもゼロ。<br>大きい数字ほど、偽物が多く潜んでいます。</p>
+    <p class="pt-facts">3〜6人　｜　全5ラウンド　｜　BOT対応</p>
+    <div class="pt-actions">
+      <a class="go" href="#rules">遊び方を見る　↓</a>
+      <a class="pt-outline" href="https://vrchat.com/home/launch?worldId=wrld_45ee3e3a-380d-419a-80a6-ad4f58e15efb" target="_blank" rel="noopener">VRChatで遊ぶ　↗</a>
+    </div>
+    <div class="pt-links"><a href="#pt-try">2枚で試す ↓</a><a href="#points">得点計算機 ↓</a></div>
+  </div>
+  <div class="pt-display" role="img" aria-label="同じ数字の6。青のOPENは6点、ピンクのPRETENDERは0点">
+    <img src="open-6.webp" width="630" height="880" alt="">
+    <img src="pretender-6.webp" width="630" height="880" alt="">
+  </div>
+</div>
+<nav aria-label="プリテンダーの案内">
+  <a href="#pt-try">体験</a><a href="#deck">カード</a><a href="#rules">遊び方</a><a href="#points">得点計算</a><a href="#pt-world">VRChat</a>
+</nav>
+<div class="feature pt-feature">
+  <section id="pt-try" aria-labelledby="pt-choice">
+    <small>TRY IT　 /　 最終ラウンド</small>
+    <h2 id="pt-choice">手札に残すのはどっち？</h2>
+    <p>同じ人が出した2枚です。<b>手札に残す1枚</b>を選んでください。最後の手札は数字の分だけマイナス。もう1枚はあなたの得点札になります。</p>
+    <div class="pt-example" hidden>
+      <div class="pt-pair">
+        <button type="button"><span class="pt-card"><span>2</span></span><span class="destination">手札にする</span></button>
+        <button type="button"><span class="pt-card"><span>6</span></span><span class="destination">手札にする</span></button>
+      </div>
+      <div class="pt-outcome" aria-live="polite" aria-atomic="true">
+        <p>カードを選ぶと、手札の正体だけがわかります。</p>
+        <button type="button" hidden>得点札を公開</button>
+      </div>
+    </div>
+    <noscript><p>たとえば「2」を手札に残し「6」を得点にすると、6がOPENなら差し引き4点、偽物ならマイナス2点です。</p></noscript>
+  </section>
+  <section id="pt-world" class="world" aria-labelledby="pt-world-title">
+    <small>WORLD　 /　 PRETENDER</small>
+    <h2 id="pt-world-title">VRChatで公開中<span>ベータ版</span></h2>
+    <p>ひとりで試すときは、空席で「参加 / 退出」を押し、「BOT ＋」で2人を追加して「準備」。ほかの人の手札に見えるのは、数字だけです。</p>
+    <dl>
+      <div><dt>プレイ人数</dt><dd>通常版 3〜6人（BOT対応）</dd></div>
+      <div><dt>ラウンド数</dt><dd>全5ラウンド</dd></div>
+      <div><dt>対応機種</dt><dd>Windows PC / Android</dd></div>
+      <div><dt>ワールド定員</dt><dd>最大32人（推奨16人）</dd></div>
+    </dl>
+    <a class="go" href="https://vrchat.com/home/launch?worldId=wrld_45ee3e3a-380d-419a-80a6-ad4f58e15efb" target="_blank" rel="noopener">VRChatで遊ぶ　↗</a>
+    <a class="pt-detail" href="https://vrchat.com/home/world/wrld_45ee3e3a-380d-419a-80a6-ad4f58e15efb" target="_blank" rel="noopener">ワールド詳細を見る ↗</a>
+  </section>
+</div>
+<article class="pt-book">
+  <section id="deck">
+    <small>01　 /　 CARDS</small>
+    <h2>大きい数字ほど、偽物が多い。</h2>
+    <p>1〜6の数字がそれぞれ8枚ずつ、全部で48枚あります。得点札にしたとき、青の<b class="open-ink">OPEN（本物）</b>は数字の分だけ加点。ピンクの<b class="fake-ink">PRETENDER（偽物）</b>は0点です。</p>
+    <div class="pt-distribution">
+      <table>
+        <caption>数字ごとの内訳（全48枚）</caption>
+        <thead><tr><th scope="col">数字</th><th scope="col">全8枚の内訳</th><th class="open-ink" scope="col">本物</th><th class="fake-ink" scope="col">偽物</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1</th><td><span class="pt-ratio" aria-hidden="true" style="--open:87.5%"></span></td><td>7枚</td><td>1枚</td></tr>
+          <tr><th scope="row">2</th><td><span class="pt-ratio" aria-hidden="true" style="--open:75%"></span></td><td>6枚</td><td>2枚</td></tr>
+          <tr><th scope="row">3</th><td><span class="pt-ratio" aria-hidden="true" style="--open:62.5%"></span></td><td>5枚</td><td>3枚</td></tr>
+          <tr><th scope="row">4</th><td><span class="pt-ratio" aria-hidden="true" style="--open:50%"></span></td><td>4枚</td><td>4枚</td></tr>
+          <tr><th scope="row">5</th><td><span class="pt-ratio" aria-hidden="true" style="--open:37.5%"></span></td><td>3枚</td><td>5枚</td></tr>
+          <tr><th scope="row">6</th><td><span class="pt-ratio" aria-hidden="true" style="--open:25%"></span></td><td>2枚</td><td>6枚</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>たとえば「6」は、8枚中たった2枚が本物。自分の手札に本物の「6」が2枚そろっていたら、ほかの人が出した「6」はすべて偽物だとわかります。</p>
+  </section>
+  <section id="rules">
+    <small>02　 /　 HOW TO PLAY</small>
+    <h2>2枚出して、2枚取る。</h2>
+    <p>通常版は3〜6人。全員が「準備」を押すと、1人6枚ずつ配られます。手札の数字は全員に見えますが、本物か偽物かを確認できるのは持ち主だけです。</p>
+    <ol class="pt-steps">
+      <li><h3>手札から2枚を選ぶ</h3>
+        <p>自分のパネルで2枚を選び、「公開」を押します。全員が決めるまで、選んだカードは自分だけに見えます。全員がそろったら、各席の2枚の数字を一斉に公開します。</p></li>
+      <li><h3>合計の小さい人から選ぶ</h3>
+        <p>出した2枚の合計が小さい人から順番に取ります。合計が同じなら、組のうち小さい方の数字を比べます。「1と5」は「2と4」より先です。まったく同じ組なら順番はランダムです。</p></li>
+      <li><h3>同じ人が出した2枚を取る</h3>
+        <p>場に残っているペアを1組選びます。自分が出したペアも選べます。別々の席から1枚ずつは取れません。</p>
+        <div class="pt-split">
+          <div><b class="open-ink">1枚目　自分の手札へ</b>先に選んだ1枚を手札に加えます。正体がわかるのは自分だけです。</div>
+          <div><b class="fake-ink">2枚目　自分の得点へ</b>同じペアの残り1枚を得点枠に置きます。正体は最後まで伏せておきます。</div>
+        </div></li>
+      <li><h3>全員が取り終えたら次のラウンドへ</h3>
+        <p>1ラウンドで手札が1枚減り、得点札が1枚増えます。5ラウンドを終えると、手札は1枚、得点札は5枚。「公開」で、いよいよ答え合わせです。</p></li>
+    </ol>
+    <details><summary>VRChatの卓でカードを取るには？</summary>
+      <p>中央の矢印が自分の席の色を指したら、あなたの番です。パネルでは、欲しいカードの画像を選んで「手札へ」、同じ席の残り1枚を選んで「得点へ」を押します。</p>
+      <p>カードをつかんで動かす場合は、先に自分の水色の枠へ1枚、次にピンクの枠か今回の得点枠へ残りの1枚を置きます。</p>
+    </details>
+    <details><summary>誰がどのカードを取ったか確認するには？</summary>
+      <p>卓の取得履歴で「R1」〜「R5」を選ぶと、誰がどの席のペアを取り、どの数字を手札と得点にしたか確認できます。「自動」で現在のラウンドに戻ります。</p>
+    </details>
+  </section>
+  <section id="points">
+    <small>03　 /　 SCORING</small>
+    <h2>偽物は0点。最後の手札は減点。</h2>
+    <p>得点札5枚のうち、OPENの数字だけを合計します。そこから最後の手札の数字を引きます。<b>手札に残ったカードは偽物でも減点</b>です。最終得点がマイナスになることもあります。</p>
+    <div id="score-tool" hidden>
+      <h3>得点計算機</h3>
+      <p>各ラウンドの得点札と、最後の手札を選んでください。偽物の得点札は数字にかかわらず「偽物」を選びます。</p>
+      <div class="pt-fields"></div>
+      <output aria-live="polite" id="pt-total"></output>
+      <button type="button">計算例に戻す</button>
+    </div>
+    <noscript><p>例　得点札が本物の6・4・2と偽物2枚、最後の手札が3なら、6＋4＋2−3＝9点です。</p></noscript>
+    <p>最終得点が最も高い人が勝ちです。同点なら、得点札の中でいちばん大きいOPENの数字を比べます。OPENがない場合は0として扱い、そこまで同じなら同順位です。</p>
+  </section>
+</article>
+<div class="pt-end">
+  <a class="go" href="https://vrchat.com/home/launch?worldId=wrld_45ee3e3a-380d-419a-80a6-ad4f58e15efb" target="_blank" rel="noopener">VRChatで遊ぶ　↗</a>
+  <a href="../index.html#community">夜ボドゲタイムのご紹介 →</a>
+</div>
+</main>
+<footer><a href="../index.html">← DracaenaQ トップ</a>© DracaenaQ</footer>
+</body>
+</html>

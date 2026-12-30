@@ -3,15 +3,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DracaenaQ｜ボードゲーム制作サークル</title>
-<meta name="description" content="DracaenaQ（ドラセナQ）の公式サイト。「メガミスチーフ」「因習村ゴーアウト」の遊び方や紹介動画、VRChatの公開ワールドと、運営するグループ「夜ボドゲタイム」を紹介します。">
+<meta name="description" content="DracaenaQ（ドラセナQ）の公式サイト。「メガミスチーフ」「因習村ゴーアウト」「PRETENDER」の遊び方と体験コーナー、VRChatの公開ワールドと、運営するグループ「夜ボドゲタイム」を紹介します。">
 <link rel="stylesheet" href="style.css?v=4"><link rel="icon" href="logo.png">
 <link rel="stylesheet" href="goout/village.css">
+<link rel="stylesheet" href="pretender/pretender.css">
+<script src="pretender/play.js" defer></script>
 <script src="trailer.js?v=2" defer></script>
 <header class="site-header">
   <a href="./index.html"><img src="logo.png" alt="">DracaenaQ</a>
-  <div class="site-links" role="navigation" aria-label="サイト内メニュー">
+  <div class="site-links works-nav" role="navigation" aria-label="サイト内メニュー">
     <a href="#megamischief">メガミスチーフ</a>
     <a href="#goout">因習村ゴーアウト</a>
+    <a href="#pretender">プリテンダー</a>
     <a href="#about">サークル紹介</a>
     <a href="#community">夜ボドゲタイム</a>
   </div>
@@ -96,6 +99,58 @@
       <div><dt>ワールド定員</dt><dd>最大32人（推奨16人）</dd></div>
     </dl>
     <a class="go" href="https://vrchat.com/home/world/wrld_b3709c08-3a61-4a0c-bbb1-97a8a0b4aec0" target="_blank" rel="noopener">VRChatでワールドを開く　↗</a>
+  </section>
+</div>
+</div>
+<div id="pretender" class="pt">
+<div class="pt-cover">
+  <div class="pt-intro">
+    <small>◆　CARD GAME　 /　 03</small>
+    <h2 class="pt-logo"><a href="pretender/"><img src="pretender/pretender.png" alt="PRETENDER" width="1280" height="720"></a></h2>
+    <div class="pt-kana">プリテンダー</div>
+    <p class="pt-catch">その「6」、本当に<span>6点？</span></p>
+    <p>同じ数字でも、本物ならそのまま得点。<br>偽物なら、何点に見えてもゼロ。<br>大きい数字ほど、偽物が多く潜んでいます。</p>
+    <p class="pt-facts">3〜6人　｜　全5ラウンド　｜　BOT対応</p>
+    <div class="pt-actions">
+      <a class="go" href="pretender/#rules">遊び方を見る　→</a>
+      <a class="pt-outline" href="https://vrchat.com/home/launch?worldId=wrld_45ee3e3a-380d-419a-80a6-ad4f58e15efb" target="_blank" rel="noopener">VRChatで遊ぶ　↗</a>
+    </div>
+    <div class="pt-links"><a href="#pt-try">2枚で試す ↓</a><a href="pretender/#points">得点計算機 →</a></div>
+  </div>
+  <div class="pt-display" role="img" aria-label="同じ数字の6。青のOPENは6点、ピンクのPRETENDERは0点">
+    <img src="pretender/open-6.webp" width="630" height="880" alt="">
+    <img src="pretender/pretender-6.webp" width="630" height="880" alt="">
+  </div>
+</div>
+<div class="feature pt-feature">
+  <section id="pt-try" aria-labelledby="pt-choice">
+    <small>TRY IT　 /　 最終ラウンド</small>
+    <h2 id="pt-choice">手札に残すのはどっち？</h2>
+    <p>同じ人が出した2枚です。<b>手札に残す1枚</b>を選んでください。最後の手札は数字の分だけマイナス。もう1枚はあなたの得点札になります。</p>
+    <div class="pt-example" hidden>
+      <div class="pt-pair">
+        <button type="button"><span class="pt-card"><span>2</span></span><span class="destination">手札にする</span></button>
+        <button type="button"><span class="pt-card"><span>6</span></span><span class="destination">手札にする</span></button>
+      </div>
+      <div class="pt-outcome" aria-live="polite" aria-atomic="true">
+        <p>カードを選ぶと、手札の正体だけがわかります。</p>
+        <button type="button" hidden>得点札を公開</button>
+      </div>
+    </div>
+    <noscript><p>たとえば「2」を手札に残し「6」を得点にすると、6がOPENなら差し引き4点、偽物ならマイナス2点です。</p></noscript>
+  </section>
+  <section id="pt-world" class="world" aria-labelledby="pt-world-title">
+    <small>WORLD　 /　 PRETENDER</small>
+    <h2 id="pt-world-title">VRChatで公開中<span>ベータ版</span></h2>
+    <p>ひとりで試すときは、空席で「参加 / 退出」を押し、「BOT ＋」で2人を追加して「準備」。ほかの人の手札に見えるのは、数字だけです。</p>
+    <dl>
+      <div><dt>プレイ人数</dt><dd>通常版 3〜6人（BOT対応）</dd></div>
+      <div><dt>ラウンド数</dt><dd>全5ラウンド</dd></div>
+      <div><dt>対応機種</dt><dd>Windows PC / Android</dd></div>
+      <div><dt>ワールド定員</dt><dd>最大32人（推奨16人）</dd></div>
+    </dl>
+    <a class="go" href="https://vrchat.com/home/launch?worldId=wrld_45ee3e3a-380d-419a-80a6-ad4f58e15efb" target="_blank" rel="noopener">VRChatで遊ぶ　↗</a>
+    <a class="pt-detail" href="https://vrchat.com/home/world/wrld_45ee3e3a-380d-419a-80a6-ad4f58e15efb" target="_blank" rel="noopener">ワールド詳細を見る ↗</a>
   </section>
 </div>
 </div>
